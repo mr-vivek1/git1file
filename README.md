@@ -1,0 +1,1 @@
+mindri magana fuck you
